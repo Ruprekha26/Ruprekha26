@@ -119,7 +119,6 @@
 ## 🔗 Connect with Me
 <p align="center">
   <a href="www.linkedin.com/in/ruprekha-singha-76a592323"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Ruprekha Singha's LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="https://x.com/SinghaRupr10293"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white&color=FF00FF" alt="Ruprekha Singha's Twitter"/></a>&nbsp;&nbsp;
   <a href="mailto:ruprekhasingha@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Ruprekha Singha's Email"/></a>
 </p>
 
